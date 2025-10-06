@@ -1,0 +1,8 @@
+boto3
+langchain-community
+langchain
+langchain-core
+langchain-aws
+langgraph
+streamlit
+streamlit-chat
